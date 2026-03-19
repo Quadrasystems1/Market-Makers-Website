@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where python3.exe)",
+      "Bash(where python.exe)",
+      "Bash(mkdir -p /tmp/docx_extract)",
+      "Read(//tmp/**)",
+      "Bash(unzip -o \"C:/Users/PraveenKumarR/Downloads/Market-Makers-Website-Content \\(1\\).docx\" word/document.xml)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(where npx:*)"
+    ]
+  }
+}
